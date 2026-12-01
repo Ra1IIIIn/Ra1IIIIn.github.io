@@ -1,0 +1,31 @@
+# Radon-Nikodym Theorem
+
+## 1. Statement
+
+Let $(X,\mathcal A)$ be a measurable space.
+
+Suppose $\mu$ and $\nu$ are
+sigma-finite measures and
+
+$$
+\nu\ll\mu.
+$$
+
+Then there exists a nonnegative
+measurable function $f$ such that
+
+$$
+\nu(E)=\int_E f\,d\mu
+$$
+
+for every $E\in\mathcal A$.
+
+## 2. Questions
+
+- Why is sigma-finiteness necessary?
+- Why is the derivative unique almost everywhere?
+- What happens if sigma-finiteness fails?
+
+## 3. References
+
+- Folland, Real Analysis.
